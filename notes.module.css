@@ -1,0 +1,164 @@
+/* The notes pane and card: Roam's own typefaces and colours, Elanor's tokens only. Long headlines, history and the
+ * editor stay inside one phone-width column. */
+.pane {
+	min-inline-size: 0;
+	padding: var(--semantic-dimension-space-padding-small);
+	color: var(--semantic-color-text-primary);
+	font: var(--semantic-typography-ui-primary);
+	overflow-wrap: anywhere;
+}
+
+.bar {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--semantic-dimension-space-gap-small);
+	margin-block: var(--semantic-dimension-space-gap-small);
+}
+
+.filter {
+	inline-size: 100%;
+}
+
+.meta {
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-secondary);
+}
+
+.title {
+	margin: 0;
+	padding-block-start: var(--semantic-dimension-space-padding-small);
+	font: var(--semantic-typography-ui-primary);
+	font-weight: var(--semantic-font-weight-ui-selected);
+}
+
+.form {
+	display: grid;
+	gap: var(--semantic-dimension-space-gap-medium);
+}
+
+.form > * {
+	min-inline-size: 0;
+}
+
+.list {
+	margin: 0;
+	padding: 0;
+	padding-block-start: var(--semantic-dimension-space-padding-small);
+	list-style: none;
+}
+
+.card,
+.row {
+	display: grid;
+	gap: var(--semantic-dimension-space-gap-x-small);
+	box-sizing: border-box;
+	inline-size: 100%;
+	padding: var(--semantic-dimension-space-padding-small);
+	border: var(--semantic-dimension-border-width-small) solid var(--semantic-color-border-secondary);
+	border-radius: var(--semantic-dimension-radius-small);
+	background: none;
+	color: var(--semantic-color-text-primary);
+	font: var(--semantic-typography-ui-primary);
+	text-align: start;
+	overflow-wrap: anywhere;
+	cursor: pointer;
+}
+
+.card:disabled {
+	cursor: default;
+}
+
+.row {
+	border-width: 0 0 var(--semantic-dimension-border-width-small);
+	border-radius: 0;
+}
+
+.row > span:not(.headline) {
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-secondary);
+}
+
+.card:enabled:hover,
+.row:hover {
+	background: var(--semantic-color-background-fill-ghost-neutral-hover);
+}
+
+.card:enabled:active,
+.row:active {
+	background: var(--semantic-color-background-fill-ghost-neutral-active);
+}
+
+.card:focus-visible,
+.row:focus-visible {
+	outline: var(--semantic-dimension-border-width-focus-ring) solid var(--semantic-color-focus-ring);
+	outline-offset: calc(-1 * var(--semantic-dimension-border-width-focus-ring));
+}
+
+.branch {
+	display: flex;
+	align-items: center;
+	gap: var(--semantic-dimension-space-gap-x-small);
+}
+
+.branch > svg {
+	flex: none;
+	inline-size: var(--semantic-dimension-size-icon);
+	block-size: var(--semantic-dimension-size-icon);
+}
+
+/* Written on the branch whose closing note stands above it. */
+.headline[data-inside] {
+	padding-inline-start: var(--semantic-dimension-space-padding-medium);
+	border-inline-start: var(--semantic-dimension-border-width-default) solid var(--semantic-color-border-primary);
+}
+
+/* As in the chat: the UI typeface, with the spacing and sizes of prose. */
+.markdown {
+	--semantic-typography-prose-primary-font-family: var(--semantic-typography-ui-primary-font-family);
+	--semantic-typography-prose-secondary-font-family: var(--semantic-typography-ui-secondary-font-family);
+
+	padding-block: var(--semantic-dimension-space-padding-small);
+	-webkit-user-select: text;
+	user-select: text;
+}
+
+.changes summary {
+	padding-block: var(--semantic-dimension-space-padding-small);
+	color: var(--semantic-color-text-secondary);
+	cursor: pointer;
+}
+
+/* What went and what came: a colour, a sign at each line, and a line's own wrapping kept clear of the sign. */
+.diff del,
+.diff ins {
+	display: block;
+	text-decoration: none;
+}
+
+.diff del {
+	background: var(--semantic-color-background-fill-secondary-negative);
+}
+
+.diff ins {
+	background: var(--semantic-color-background-fill-secondary-positive);
+}
+
+.line {
+	padding-inline: calc(var(--semantic-dimension-space-padding-x-small) + 2ch)
+		var(--semantic-dimension-space-padding-x-small);
+	text-indent: -2ch;
+	white-space: pre-wrap;
+}
+
+.sign {
+	font-weight: var(--semantic-font-weight-ui-selected);
+}
+
+.diff del .sign {
+	color: var(--semantic-color-text-negative);
+}
+
+.diff ins .sign {
+	color: var(--semantic-color-text-positive);
+}

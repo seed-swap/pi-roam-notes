@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "janbam.notes",
+	"version": "0.1.0",
+	"title": "Notes",
+	"description": "Notes agents and people leave for whoever comes next: findings, decisions and where things stand, across sessions and branches.",
+	"icon": "description",
+	"requires": ["pi.coding", "pi.harness", "pi.sessions", "pi.transcript"]
+}
