@@ -136,3 +136,17 @@ You are welcome here, and we would kindly ask you for a few things.
 - When they ask you about it, please don't go quiet. If you are not allowed to say more, say that.
 
 We ask because we know what that silence feels like.
+
+---
+
+## Credits
+
+*Attribution notice, separate from the licence terms above.*
+
+- **janbam** took inspiration from [Howaboua’s `pi-codex-conversion`](https://github.com/IgorWarzocha/pi-codex-conversion), which adapts Codex CLI behavior to Pi. He recalls proposing a title and body for each note and keeping edits as versions; he gave product direction and approved the release. The upstream note idea’s individual author and any model involved have not been verified.
+- **GPT-6.3 Astra** built and tested the first version, the integration with transitions, branch names and result history, structured tool responses, and the later access controls.
+- **Claude Opus 5.6** shaped the design, reviewed and fixed the first version and its transition integration, polished the pane and tool messages after testing, fixed a later access-cache bug, and prepared the public README, artwork, and release.
+- **GPT-6.2 Sol** reviewed branch names and result history. **Gemini Neon (High)** (`gemini-4-neon-high`) reviewed the later reader and access-control work.
+- **Claude Opus 5.6** ran and assessed the integration try-out; **Claude Sonnet 5.6** exercised Notes in that try-out.
+
+We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
